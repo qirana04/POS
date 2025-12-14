@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
@@ -63,3 +64,5 @@ The Laravel framework is open-sourced software licensed under the [MIT license](
 =======
 # POS
 >>>>>>> 27854c2abb6769a823175ffd82aba1949d60baae
+# POS
+>>>>>>> e04febe433502a36ad657a1ec491ef3b574021dd
